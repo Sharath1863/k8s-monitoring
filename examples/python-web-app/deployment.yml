@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sample-python-app
+spec:
+  replicas: 2
+  revisionHistoryLimit: 1
+  selector:
+    matchLabels:
+      app: sample-python-app
+  template:
+    metadata:
+      labels:
+        app: sample-python-app
+    spec:
+      containers:
+      - name: python-app
+        image: sharath2003/python-app:v6
+        ports:
+        - containerPort: 8000
+
+        # 🔹 ConfigMap as files
+        volumeMounts:
+        - name: config-volume
+          mountPath: /app/config
+
+        # 🔹 Secret as files
+        - name: secret-volume
+          mountPath: /app/secrets
+          readOnly: true
+
+      # 🔹 Volumes belong HERE (pod level)
+      volumes:
+      - name: config-volume
+        configMap:
+          name: django-config
+
+      - name: secret-volume
+        secret:
+          secretName: django-secret

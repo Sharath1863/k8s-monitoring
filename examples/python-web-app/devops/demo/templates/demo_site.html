@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Sharath Chandra - DevOps Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  height: 100vh;
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* Style the header */
+header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 20px 30px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin-bottom: 10px;
+  color: white;
+}
+
+header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+  font-size: 15px;
+  color: #ffd700;
+  font-weight: 500;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Container for content */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+section {
+  display: flex;
+  height: calc(100vh - 220px);
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  width: 25%;
+  background: linear-gradient(135deg, #434343 0%, #000000 100%);
+  padding: 20px 20px;
+}
+
+nav h3 {
+  color: #ffd700;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+}
+
+nav ul li {
+  margin-bottom: 12px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 8px 15px;
+  display: block;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+nav ul li a:hover {
+  background: rgba(255, 215, 0, 0.2);
+  border-left-color: #ffd700;
+  transform: translateX(5px);
+}
+
+article {
+  padding: 20px 30px;
+  width: 75%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  overflow-y: auto;
+}
+
+article h1 {
+  color: #2a5298;
+  margin-bottom: 15px;
+  font-size: 24px;
+  border-bottom: 3px solid #ffd700;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+article p {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Tech Stack Section */
+.tech-stack {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid rgba(42, 82, 152, 0.3);
+}
+
+.tech-stack h2 {
+  color: #2a5298;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.tech-icons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.tech-item {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.tech-item i {
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+
+.tech-item .fa-docker {
+  color: #2496ED;
+}
+
+.tech-item .fa-aws {
+  color: #FF9900;
+}
+
+.tech-item .fa-git-alt {
+  color: #F05032;
+}
+
+.tech-item .fa-python {
+  color: #3776AB;
+}
+
+.tech-item .fa-linux {
+  color: #FCC624;
+}
+
+.tech-item .fa-jenkins {
+  color: #D24939;
+}
+
+.tech-item span {
+  display: block;
+  color: #333;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+  }
+  
+  nav, article {
+    width: 100%;
+  }
+  
+  header h2 {
+    font-size: 28px;
+  }
+  
+  header p {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>Sharath Chandra</h2>
+  <p>Junior AWS DevOps Engineer | Docker | Kubernetes | Terraform | CI/CD | Monitoring</p>
+</header>
+
+<div class="container">
+  <section>
+    <nav>
+      <h3>Connect With Me</h3>
+      <ul>
+        <li><a href="https://www.linkedin.com" target="_blank">🔗 LinkedIn</a></li>
+        <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        <li><a href="https://aws.amazon.com" target="_blank">☁️ AWS</a></li>
+      </ul>
+    </nav>
+    
+    <article>
+      <h1>About Me</h1>
+      <p>Junior AWS DevOps Engineer focused on cloud infrastructure, automation, and reliability.</p>
+      <p>Hands-on with Docker, Kubernetes, Terraform, CI/CD, and monitoring. Open to impactful roles and collaborations.</p>
+      
+      <div class="tech-stack">
+        <h2>Tech Stack & Tools</h2>
+        <div class="tech-icons">
+          <div class="tech-item">
+            <i class="fab fa-docker"></i>
+            <span>Docker</span>
+          </div>
+          <div class="tech-item">
+            <i class="fas fa-dharmachakra"></i>
+            <span>Kubernetes</span>
+          </div>
+          <div class="tech-item">
+            <i class="fab fa-aws"></i>
+            <span>AWS</span>
+          </div>
+          <div class="tech-item">
+            <i class="fas fa-cube"></i>
+            <span>Terraform</span>
+          </div>
+          <div class="tech-item">
+            <i class="fab fa-git-alt"></i>
+            <span>Git</span>
+          </div>
+          <div class="tech-item">
+            <i class="fab fa-jenkins"></i>
+            <span>CI/CD</span>
+          </div>
+          <div class="tech-item">
+            <i class="fab fa-python"></i>
+            <span>Python</span>
+          </div>
+          <div class="tech-item">
+            <i class="fab fa-linux"></i>
+            <span>Linux</span>
+          </div>
+          <div class="tech-item">
+            <i class="fas fa-chart-line"></i>
+            <span>Monitoring</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+</div>
+
+</body>
+</html>
+
